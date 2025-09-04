@@ -1,0 +1,40 @@
+/* Smooth scrolling for navbar links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 80vh;
+  padding: 5rem 2rem;
+  background: #e9f7fe; /* soft blue background */
+}
+
+/* Section Backgrounds */
+#mission {
+  background-color: #f8f9fa; /* light gray */
+}
+
+#programs {
+  background-color: #ffffff; /* white */
+}
+
+#contact {
+  background-color: #f8f9fa; /* light gray */
+}
+
+/* Card Hover Effect */
+.card:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* Add spacing to navbar links on mobile */
+.navbar-nav .nav-link {
+  margin-right: 1rem;
+}
